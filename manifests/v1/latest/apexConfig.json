@@ -55,21 +55,32 @@
     "apexFormBaseTableName": "apexForm",
     "apexFormFormID": "formID",
     "apexFormFormName": "formName",
+    
     "apexFormHtmlSizeForm": "htmlSizeForm",
     "apexFormLandingPage" : "formLandingPage",
     "apexFormLandingPageCOLS": [
       "IDapexForm",
       "formName"
     ],
+    "apexFormProContextCOLS": [
+      "proBaseTableName",
+      "proBaseTablePrimaryKeyName",
+      "IDapexForm",
+      "formName",
+      "formVersion"
+    ],
     "apexFormNavigateToCOLS": [
       "htmlCodeBase64EncodedFlat",
-      "payloadKeyQty"
+			"payloadKeyQty",
+      "jsLibraryQty"
     ],
     "apexFormPrimaryID": "IDapexForm",
     "apexFormPropertyCOLS": [
       "formName",
       "jsLibraryIdListCSV"
     ],
+  "apexFormSelectLayout": "SelectLayout",
+
     "apexFormVariableBaseTableName": "apexFormVariable",
     "apexFormVariablePayloadKeyName": "payLoadKeyName",
     "apexFormVariablePropertyCOLS": [
@@ -96,6 +107,8 @@
     "apexGlobalFieldName": "fieldName",
     "apexGlobalFields": "fields",
     "apexGlobalFileName": "fileName",
+    "apexGlobalForm": "form",
+    "apexGlobalFormProperty": "formProperty",
     "apexGlobalId": "id",
     "apexGlobalInsert": "insert",
     "apexGlobalIsActive": "isActive",
@@ -109,6 +122,7 @@
     "apexGlobalNextName": "{ Forward + }",
     "apexGlobalNo": "No",
     "apexGlobalOk": "ok",
+    "apexGlobalPayloadKey": "payloadKey",
     "apexGlobalPrevious": "previous",
     "apexGlobalPreviousName": "{ - Back }",
     "apexGlobalPrimaryKeyColumn": "primaryKeyColumn",
@@ -153,7 +167,7 @@
     "apexModuleApex": "apex",
     "apexModuleName": "module",
     "apexModulePro": "pro",
-    
+
     "apexSearchOperatorVariable": "{?}",
 
     "apexTargetWindowPropertyCOLS": [
