@@ -3,7 +3,7 @@
     "annotatedDate": "2026-10-27",
     "author": "apexFMP Architecture",
 
-    "bundleVersion": "1.0.4",
+    "bundleVersion": "1.0.6",
 
     "channel" : "stable",
 
@@ -50,6 +50,7 @@
     "apexActionZoomOutName": "Zoom Out { - }",
     "apexActionZoomInName": "Zoom In { + }",
     
+    "apexBootStrapLibSemVer": "bootStrapSemVer",
     "apexBootStrapManifestName": "apexBootstrapManifest",
 
     "apexFormBaseTableName": "apexForm",
@@ -65,6 +66,7 @@
     "apexFormProContextCOLS": [
       "proBaseTableName",
       "proBaseTablePrimaryKeyName",
+      "proVersion",
       "IDapexForm",
       "formName",
       "formVersion"
@@ -127,6 +129,7 @@
     "apexGlobalPreviousName": "{ - Back }",
     "apexGlobalPrimaryKeyColumn": "primaryKeyColumn",
     "apexGlobalPrimaryKeyValue": "primaryKeyValue",
+    "apexGlobalReport": "report",
     "apexGlobalRequestId": "requestId",
     "apexGlobalRequests": "requests",
     "apexGlobalResults": "results",
@@ -150,6 +153,7 @@
     "apexJsFunctionReceivePayload": "apexReceivePayload",
   
     "apexLibBundleVersion": "1.0.2",
+    "apexLibBundleVersionName":"bundleVersion",
     "apexLibName": "libraryName",
     "apexLibNameValue": "libraries",
     "apexLibProperty": [
